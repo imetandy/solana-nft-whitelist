@@ -1,0 +1,19 @@
+{
+    "license": "ISC",
+    "scripts": {
+        "test": "ts-node main.ts"
+    },
+    "dependencies": {
+        "@metaplex-foundation/digital-asset-standard-api": "^2.0.0",
+        "@metaplex-foundation/mpl-core-das": "^0.1.0",
+        "@metaplex-foundation/umi": "^1.2.0",
+        "@metaplex-foundation/umi-bundle-defaults": "^1.2.0",
+        "@solana/kit": "^2.3.0",
+        "dotenv": "^17.2.1"
+    },
+    "devDependencies": {
+        "ts-node": "^10.9.2",
+        "typescript": "^5.7.3"
+    },
+    "type": "module"
+}
